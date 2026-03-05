@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+
+# Python compiled bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Database
+instance/
+*.db
+*.sqlite3
+
+# User Uploads & Temporary Files
+uploads/
+
+# Environment Variables (Best practice to keep secrets safe)
+.env
+.env.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
