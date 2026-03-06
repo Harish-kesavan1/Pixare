@@ -35,10 +35,10 @@ print("🔥 APP.PY RUNNING 🔥")
 
 app.config["JWT_SECRET_KEY"] = os.getenv("JWT_SECRET_KEY")
 app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(hours=1)
-
+FRONTEND_URL = os.getenv("FRONTEND_URL")
 CORS(
     app,
-    resources={r"/*": {"origins": "http://localhost:5173"}},
+    resources={r"/*": {"origins": FRONTEND_URL}},
     supports_credentials=True
 )
 
